@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+    --bg-gradient: linear-gradient(135deg, #0a1733 0%, #142850 60%, #274690 100%);
+    --glass-bg: rgba(20, 30, 60, 0.55);
+    --glass-border: rgba(39, 70, 144, 0.35);
+    --shadow: 0 8px 32px 0 rgba(39, 70, 144, 0.18);
+    --text-color: #eaf0fa;
+    --accent: #4f8cff;
+    --accent-glow: 0 0 8px #4f8cff, 0 0 16px #4f8cff44;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--bg-gradient);
+    color: var(--text-color);
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    letter-spacing: 0.03em;
+    box-shadow: var(--shadow);
+}
+
